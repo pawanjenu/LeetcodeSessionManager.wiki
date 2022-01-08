@@ -1,4 +1,4 @@
-For Chrome/Chromium Users:
+For **Chrome/Chromium Users**:
 * Please download the `LeetcodeSessionManager-V*.zip` from [latest Release](https://github.com/pawanjenu/LeetcodeSessionManager/releases/latest).
 * Extract the downloaded `LeetcodeSessionManager-V*.zip` file and note the extracted path.
 * Open this url in Chrome [chrome://extensions/](chrome://extensions/).
@@ -6,5 +6,5 @@ For Chrome/Chromium Users:
 * Now click on **`Load unpacked button`** on the top left and select the extracted folder.
 * you are all-set now, head over to leetcode.com and enjoy the articles!
 
-For Firefox Users:
+For **Firefox Users**:
 * Please install from [https://addons.mozilla.org/en-US/firefox/addon/leetsessionmanager/](https://addons.mozilla.org/en-US/firefox/addon/leetsessionmanager/)
