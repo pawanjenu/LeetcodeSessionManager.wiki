@@ -7,7 +7,4 @@ For Chrome/Chromium Users:
 * you are all-set now, head over to leetcode.com and enjoy the articles!
 
 For Firefox Users:
-* Please download the `leetsessionmanager-*.xpi` from [latest Release](https://github.com/pawanjenu/LeetcodeSessionManager/releases/latest).
-* Open this url in Chrome [about:addons](about:addons).
-* Now click settings icon on the top mid, and click on **`install add-on from file`** select the downloaded `leetsessionmanager-*.xpi` file.
-* you are all-set now, head over to leetcode.com and enjoy solving!
+* Please install from [https://addons.mozilla.org/en-US/firefox/addon/leetsessionmanager/](https://addons.mozilla.org/en-US/firefox/addon/leetsessionmanager/)
