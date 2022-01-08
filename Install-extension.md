@@ -1,6 +1,6 @@
 For **Chrome/Chromium Users**:
-* Please download the `LeetcodeSessionManager-V*.zip` from [latest Release](https://github.com/pawanjenu/LeetcodeSessionManager/releases/latest).
-* Extract the downloaded `LeetcodeSessionManager-V*.zip` file and note the extracted path.
+* Please download the `LeetcodeSessionManager-*.zip` from [latest Release](https://github.com/pawanjenu/LeetcodeSessionManager/releases/latest).
+* Extract the downloaded `LeetcodeSessionManager-*.zip` file and note the extracted path.
 * Open this url in Chrome [chrome://extensions/](chrome://extensions/).
 * If the developer mode is not turned on, turn it on by clicking the toggle in the top right corner.
 * Now click on **`Load unpacked button`** on the top left and select the extracted folder.
