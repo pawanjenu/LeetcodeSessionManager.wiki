@@ -7,6 +7,3 @@ if User-1, activates his session in his device and at the same time you(User-2) 
 
 How does this extension solve this issue?
 you get to choose the session(sub-account) you want to track your submissions, and this extension will make sure, its tracked inside your chosen session.
-
-# Installation guide:
-Please head over to: [Installation section](https://github.com/pawanjenu/LeetcodeSessionManager/wiki/Install-extension)
